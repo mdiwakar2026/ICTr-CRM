@@ -1,0 +1,83 @@
+=====================================================================
+  ICTPI (CHENNAI CHAPTER) - MEMBER CRM Installation guide (Windows)
+  Institute of Chartered Tax Practitioners India
+=====================================================================
+
+WHAT YOU NEED
+  - A Windows 10 or 11 computer
+  - An internet connection (for installation and for the page styling)
+  - Python 3.10 or newer (free) - see step 1
+
+---------------------------------------------------------------------
+STEP 1 - Install Python (skip this if Python is already installed)
+---------------------------------------------------------------------
+  1. Go to https://www.python.org/downloads/ and click "Download Python".
+  2. Run the downloaded file.
+  3. IMPORTANT: on the first screen, TICK the box
+        [x] Add python.exe to PATH
+     and then click "Install Now".
+
+---------------------------------------------------------------------
+STEP 2 - Install the CRM (one time only)
+---------------------------------------------------------------------
+  1. Right-click the ZIP file and choose "Extract All...".
+     Extract it to a permanent place, for example  C:\ICTP_CRM
+     (do not run it from inside the ZIP).
+  2. Open the extracted folder and double-click   install.bat
+     - If Windows shows "Windows protected your PC", click
+       "More info" and then "Run anyway".
+  3. When asked, choose the admin USERNAME and PASSWORD
+     (at least 8 characters). Typing the password is hidden.
+     Remember these - you will need them to sign in.
+
+---------------------------------------------------------------------
+STEP 3 - Use the CRM (every day)
+---------------------------------------------------------------------
+  1. Double-click   run_crm.bat
+  2. Your browser opens  http://127.0.0.1:5000  automatically.
+  3. Sign in with the username and password from Step 2.
+  4. Keep the black window open while you work. Close it to stop.
+
+  Tip: right-click run_crm.bat > Send to > Desktop (create shortcut).
+
+---------------------------------------------------------------------
+FORGOT THE PASSWORD?
+---------------------------------------------------------------------
+  Double-click  reset_password.bat  and set a new one,
+  then restart run_crm.bat.
+
+---------------------------------------------------------------------
+WHERE IS MY DATA?
+---------------------------------------------------------------------
+  data\ICTr_CRM_Database.xlsx   - the live member database (Excel)
+  data\backups\                 - automatic backup before every change
+  uploads\aadhaar\              - uploaded Aadhaar documents
+  .env                          - your password and settings
+
+  * Close the Excel file before saving changes in the CRM.
+  * Each computer keeps its OWN copy of the data. To move data to
+    another computer, copy the  data  and  uploads  folders.
+  * To back up, copy the  data  and  uploads  folders to a safe place.
+
+---------------------------------------------------------------------
+PRIVACY
+---------------------------------------------------------------------
+  This package contains members' personal details (names, mobile
+  numbers, emails) and will store Aadhaar documents. Install it only
+  on trusted computers, protect it with a strong password and do not
+  share the folder publicly.
+
+---------------------------------------------------------------------
+OPTIONAL - automatic WhatsApp / Email
+---------------------------------------------------------------------
+  Without setup, the CRM gives you WhatsApp/email links to send each
+  approved message yourself. To send automatically, open the  .env
+  file in Notepad, fill in the SMTP_... (email) and/or WHATSAPP_...
+  values, save and restart the CRM. See README.md for details.
+
+PROBLEMS?
+  "Python is not installed"  -> do Step 1 again, tick "Add to PATH".
+  "File is open in another program" -> close the Excel database.
+  Page opens but says it cannot connect -> make sure run_crm.bat is
+  still running (the black window is open).
+=====================================================================

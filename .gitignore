@@ -1,0 +1,14 @@
+.env
+data/
+uploads/
+__pycache__/
+*.pyc
+.venv/
+dist/
+.claude/
+
+# Real member data (names, phones, emails) - never commit.
+# A fresh clone uses sample_data/ICTr_Database_sample.xlsx instead.
+ICTr_Database.xlsx
+Old DB.xlsx
+~$*.xlsx
